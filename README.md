@@ -33,3 +33,9 @@ Construo o **[Laurus](https://uselaurus.com)**, um SaaS modular em produção pa
 Antes da TI, atuei com hotelaria e suporte a sistemas de gestão (PMS) — experiência que hoje aplico no desenho de produto, no suporte ao usuário e na resolução de problemas em operação real.
 
 Inglês intermediário (B1, evoluindo para B2).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/henrykhsa/henrykhsa/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/henrykhsa/henrykhsa/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/henrykhsa/henrykhsa/output/github-contribution-grid-snake.svg">
+</picture>
