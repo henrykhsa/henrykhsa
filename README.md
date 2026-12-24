@@ -1,5 +1,7 @@
 # Henry
 
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=B38749&center=true&vCenter=true&width=520&lines=Desenvolvedor+Next.js+%2B+TypeScript;Construindo+o+Laurus;Buscando+oportunidade+j%C3%BAnior%2Fest%C3%A1gio" alt="Desenvolvedor Next.js + TypeScript · Construindo o Laurus · Buscando oportunidade júnior/estágio" /></p>
+
 Desenvolvedor em transição para TI, estudante de Ciência da Computação na Estácio (6º semestre em 2027), baseado em Sumaré/SP. Busco oportunidade júnior ou estágio em desenvolvimento.
 
 Construo o **[Laurus](https://uselaurus.com)**, um SaaS modular em produção para hotelaria, PDV e delivery — desenvolvido por mim desde janeiro de 2024.
